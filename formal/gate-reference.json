@@ -1,0 +1,15 @@
+{
+  "params": [
+    "op",
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "operations": [
+    0,
+    1
+  ],
+  "assertions": 288,
+  "reference": "(ite (= op 0) (ite (and (= a b) (< c 32) (< d 16)) 1 0) (ite (and (<= 0 a) (<= a c)) (ite (>= a b) 1 2) 0))"
+}
